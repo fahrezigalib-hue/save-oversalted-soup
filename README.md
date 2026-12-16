@@ -1,6 +1,6 @@
-[![Bounty](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/bounty.svg?repo=fahrezigalib-hue/save-oversalted-soup)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=badge)
-[![Rank](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/rank.svg?repo=fahrezigalib-hue/save-oversalted-soup)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=badge)
-[![Reward](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/reward.svg?repo=fahrezigalib-hue/save-oversalted-soup)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=badge)
+[![make.fun bounty](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=badge)
+[![make.fun rank](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/fahrezigalib-hue/save-oversalted-soup/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=badge)
+[![make.fun reward](https://make.fun/badge/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e/fahrezigalib-hue/save-oversalted-soup/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e?utm_source=github&utm_medium=readme&utm_campaign=badge)
 
 # Save the Oversalted Soup
 
